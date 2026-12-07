@@ -1,0 +1,2 @@
+# NetShield-Big-Data-Analytics-Based-Network-Intrusion-Detection-System.-
+NetShield is an intelligent cybersecurity project designed to detect, analyze and classify malicious network traffic using Big Data Analytics and Machine Learning. The system utilizes the UNSW-NB15 cybersecurity dataset containing approximately 2.54 million network traffic records, covering normal traffic and nine attack categories
